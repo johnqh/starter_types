@@ -1,5 +1,10 @@
 # Starter Types
 
+> **Git policy — never auto-commit or auto-push.** Leave your work in the working tree.
+> Run `git commit`, `git push`, `gh pr create`, or `scripts/push_all.sh` **only when the user
+> explicitly asks in that turn**. Approval for an earlier change does not carry forward, and
+> finishing a task is not permission to commit it.
+
 Shared TypeScript type definitions for the Starter API ecosystem.
 
 **npm**: `@sudobility/starter_types` (public)
@@ -97,3 +102,7 @@ All other starter_* projects depend on this package. This package depends on `@s
 - Always run `bun run verify` before publishing to catch type errors, lint issues, and build failures
 - The `BaseResponse<T>` wrapper is the standard API envelope -- all API responses must conform to it
 - Do not add runtime dependencies; this package should remain a lightweight type-only dependency (response helpers are the sole exception)
+
+## Git Workflow
+
+- Do not use feature branches for code changes. Always stay on the current branch.
